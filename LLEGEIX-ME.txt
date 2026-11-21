@@ -1,33 +1,31 @@
-NEXSOCIAL v6.14 — Targeta digital (darrere mes espaiat)
-========================================================
-Substitueix de la v6.8 a la v6.13 (inclou tot el que portaven). S'aplica damunt de la v6.7.
+NEXSOCIAL v6.15 — Triptic interactiu a Acompanyament Personal
+=============================================================
+S'aplica damunt de la v6.14 (la que ja hi ha publicada). No substitueix cap pedac.
 
 COM APLICAR-HO
   Descomprimeix damunt de la carpeta del repositori WEB, sobreescriu,
   i fes commit + push amb GitHub Desktop. No cal esborrar res.
-  El CSS de la seccio va dins la mateixa pagina: no cal tocar cap segell ?v=.
+  El CSS i el JS van dins la mateixa pagina: no cal tocar cap segell ?v=.
 
 QUE CANVIA
-  contacte/index.html     Nova seccio "La nostra targeta, sempre a ma"
-  contacte/index.es.html  Nova seccio "Nuestra tarjeta, siempre a mano"
-    - Targeta que es gira en tocar-la (portada / darrere)
-    - Boto "Envia-la per WhatsApp": obre WhatsApp amb un missatge
-      i l'enllac curt nexsocial.org/targeta
-    - Etiquetes Open Graph: en compartir la pagina surt la targeta
-    - Boto "Descarrega-la": baixa la imatge amb les dues cares
-    - Fora l'espai buit sota el formulari: la targeta ja es veu
-      a la primera pantalla
-    - Enllac "La nostra targeta digital" sota l'horari, que baixa fins a la targeta
+  nexacompanya/acompanyament-personal/index.html     (catala)
+  nexacompanya/acompanyament-personal/index.es.html  (castella)
+    - Nou bloc entre "Acompanyament individual i quotidia" i
+      "Activitats grupals i de barri":
+        * Triptic en 3D que s'obre, es tanca i es gira en tocar-lo
+          (portada / obert / interior / contraportada)
+        * Text real al costat (Badalona, sense requisits, primeres
+          places gratuites) + botons WhatsApp i Trucar + PDF
+    - Descripcio de la pagina amb "Badalona" i zona de servei
+      Badalona a les dades estructurades (Schema.org)
+    - Fora les etiquetes duplicades de descripcio i canonical.
+      A la versio castellana la segona canonical apuntava a la
+      catalana: Google podia tractar la pagina ES com a duplicada.
+  sitemap.xml   data d'actualitzacio d'aquestes dues pagines
 
-FITXERS NOUS (a la v6.14 s'actualitzen les imatges de la targeta)
-  targeta/index.html          Enllac curt nexsocial.org/targeta (mostra la
-  targeta/index.es.html       targeta a WhatsApp i porta a Contacte)
-  images/targeta-og.jpg       (94 KB, la imatge de la previsualitzacio)
-  images/targeta-cara-a.jpg     (118 KB)
-  images/targeta-cara-b.jpg     (126 KB)
-  images/targeta-nexsocial.jpg  (357 KB, la que es descarrega)
+FITXERS NOUS
+  images/triptic/C.webp I1.webp I2.webp I3.webp F.webp B.webp  (~400 KB)
+  images/triptic-nexsocial.pdf   (2,9 MB, el PDF d'impremta sense sang)
 
-ENLLAC PER COMPARTIR
-  https://nexsocial.org/targeta
-  (WhatsApp guarda la previsualitzacio dels enllacos ja enviats: l'enllac
-  antic /contacte/#targeta pot seguir sortint sense imatge un temps.)
+ENLLAC DIRECTE AL BLOC
+  https://nexsocial.org/nexacompanya/acompanyament-personal/#triptic
