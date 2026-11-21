@@ -1,31 +1,33 @@
-NEXSOCIAL v6.15 — Triptic interactiu a Acompanyament Personal
-=============================================================
-S'aplica damunt de la v6.14 (la que ja hi ha publicada). No substitueix cap pedac.
+NEXSOCIAL v6.16 — Triptic interactiu + revisio SEO de totes les pagines
+======================================================================
+Substitueix la v6.15 (la porta tota a dins). S'aplica damunt de la v6.14.
+Si ja has pujat la v6.15, aquesta s'hi pot aplicar igualment.
 
 COM APLICAR-HO
   Descomprimeix damunt de la carpeta del repositori WEB, sobreescriu,
   i fes commit + push amb GitHub Desktop. No cal esborrar res.
-  El CSS i el JS van dins la mateixa pagina: no cal tocar cap segell ?v=.
+  No cal tocar cap segell ?v=.
 
-QUE CANVIA
-  nexacompanya/acompanyament-personal/index.html     (catala)
-  nexacompanya/acompanyament-personal/index.es.html  (castella)
-    - Nou bloc entre "Acompanyament individual i quotidia" i
-      "Activitats grupals i de barri":
-        * Triptic en 3D que s'obre, es tanca i es gira en tocar-lo
-          (portada / obert / interior / contraportada)
-        * Text real al costat (Badalona, sense requisits, primeres
-          places gratuites) + botons WhatsApp i Trucar + PDF
-    - Descripcio de la pagina amb "Badalona" i zona de servei
-      Badalona a les dades estructurades (Schema.org)
-    - Fora les etiquetes duplicades de descripcio i canonical.
-      A la versio castellana la segona canonical apuntava a la
-      catalana: Google podia tractar la pagina ES com a duplicada.
-  sitemap.xml   data d'actualitzacio d'aquestes dues pagines
+1. TRIPTIC INTERACTIU (el que portava la v6.15)
+  nexacompanya/acompanyament-personal/index.html i index.es.html
+    - Bloc entre "Acompanyament individual i quotidia" i "Activitats
+      grupals i de barri": triptic 3D que s'obre i es gira, text real,
+      botons WhatsApp i Trucar, PDF descarregable
+    - "Badalona" a la descripcio i a les dades estructurades
+  images/triptic/*.webp (6 cares, ~400 KB) i images/triptic-nexsocial.pdf
 
-FITXERS NOUS
-  images/triptic/C.webp I1.webp I2.webp I3.webp F.webp B.webp  (~400 KB)
-  images/triptic-nexsocial.pdf   (2,9 MB, el PDF d'impremta sense sang)
+2. REVISIO SEO (27 pagines mes, nomes la capcalera; el contingut no canvia)
+  - Les versions castellanes deien a Google que eren una copia de la
+    catalana (canonical apuntant a la pagina en catala). Ara cada
+    versio apunta a si mateixa. Afecta 13 pagines ES.
+  - Fora les etiquetes de descripcio i canonical duplicades
+    (10 pagines mes, a part de les dues d'acompanyament personal).
+  - Afegides les etiquetes d'idioma (hreflang ca / es) a les 16 pagines
+    que no en tenien: Google sap quina versio ensenyar a cada idioma.
+  - sitemap.xml: afegida entitats/consultoria-social en castella.
 
-ENLLAC DIRECTE AL BLOC
+Comprovat en local: les 35 pagines carreguen sense errors i totes
+tenen una sola descripcio i una sola canonical.
+
+ENLLAC DIRECTE AL TRIPTIC
   https://nexsocial.org/nexacompanya/acompanyament-personal/#triptic
