@@ -1688,5 +1688,15 @@ function nexShowApp() {
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4412cf617bb04c19890fddcd86951cc7"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="/js/nexsocial-extres.js?v=d22391d7"></script>
+<script>
+/* Enllaços directes als textos legals: nexsocial.org/#aviso-legal, #privacidad, #cookies
+   (també #avis-legal i #privacitat). Els fa servir la web de Nexmetis, que és de NexSocial SCCL. */
+(function () {
+  var m = { '#avis-legal': 'modal-legal', '#aviso-legal': 'modal-legal', '#privacitat': 'modal-privacitat', '#privacidad': 'modal-privacitat', '#cookies': 'modal-cookies' };
+  function go() { var id = m[location.hash]; if (id && typeof openModal === 'function' && document.getElementById(id)) openModal(id); }
+  window.addEventListener('load', go);
+  window.addEventListener('hashchange', go);
+})();
+</script>
 </body>
 </html>
