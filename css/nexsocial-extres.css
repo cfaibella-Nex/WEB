@@ -66,3 +66,12 @@ body.sb-noanim .sidebar,body.sb-noanim .main,body.sb-noanim .topbar{transition:n
 .nx-credit__nm img{width:16px;height:16px;border-radius:4px;display:block;filter:grayscale(1);opacity:.85;transition:filter .2s ease,opacity .2s ease}
 .nx-credit:hover .nx-credit__nm img,.nx-credit:focus-within .nx-credit__nm img{filter:none;opacity:1}
 @media(max-width:640px){.nx-credit__sep{display:none}.nx-credit__part{display:block;white-space:normal}.footer-bottom .nx-credit{align-items:flex-start}}
+
+/* Peu inferior en dues columnes de dues línies: legal a l'esquerra, IA i crèdit a la dreta */
+@media(min-width:768px){
+  .footer-bottom{display:grid;grid-template-columns:1fr auto;column-gap:32px;row-gap:6px;align-items:center}
+  #footer-copy{grid-column:1;grid-row:1}
+  #footer-reg{grid-column:1;grid-row:2}
+  #footer-ia{grid-column:2;grid-row:1;text-align:right}
+  .footer-bottom .nx-credit{grid-column:2;grid-row:2;justify-content:flex-end}
+}
