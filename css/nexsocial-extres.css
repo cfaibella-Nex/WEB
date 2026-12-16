@@ -56,7 +56,7 @@ body.sb-noanim .sidebar,body.sb-noanim .main,body.sb-noanim .topbar{transition:n
 #footer-ia{flex-basis:100%}
 
 /* ── Crèdit Nexmetis Tech · NexSocial (model comú, discret) ── */
-.footer-bottom .nx-credit{flex-basis:100%;display:flex;align-items:center;gap:6px;font-size:11px;line-height:1.5;color:#2a3d28;letter-spacing:.01em;opacity:.7;transition:opacity .2s ease}
+.footer-bottom .nx-credit{flex-basis:100%;display:flex;align-items:center;gap:6px;font-size:11px;line-height:1.5;color:#2a3d28;letter-spacing:.01em;opacity: .8;transition:opacity .2s ease}
 .footer-bottom .nx-credit:hover,.footer-bottom .nx-credit:focus-within{opacity:1}
 .nx-credit__txt{font-style:normal;min-width:0}
 .footer-bottom .nx-credit a{color:inherit;text-decoration:none;border-bottom:0}
