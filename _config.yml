@@ -1,0 +1,6 @@
+# GitHub Pages: carpetes i fitxers de treball que no s'han de publicar
+exclude:
+  - partials
+  - tools
+  - _backup
+  - LLEGEIX-ME.txt

@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - 'partials/**'
+      - '**.html'
       - 'css/**'
       - 'js/**'
       - 'tools/render.py'
@@ -27,6 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Injectar menu i footer a totes les pagines
         run: python3 tools/render.py
@@ -40,6 +43,6 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Regenera menu i footer des de partials/"
+          git commit -m "Regenera menu, footer, SEO i sitemap"
           git pull --rebase origin main
           git push
