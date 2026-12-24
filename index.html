@@ -1689,32 +1689,6 @@ function initStickyStack() {
 })();
 
 document.addEventListener('DOMContentLoaded', initStickyStack);
-// Credencials dels socis (per producció, moure a Supabase/backend)
-var INTEL_USERS = {
-  'infonex@nexsocial.org': 'Nexsocial2026!'
-};
-// URL de l'eina (pujar intel_social.html a /tools/intel.html o similar)
-var INTEL_URL = 'intel.html';
-
-function nexDoLogin() {
-  var email = document.getElementById('intel-email').value.trim().toLowerCase();
-  var pass  = document.getElementById('intel-pass').value;
-  var err   = document.getElementById('intel-error');
-
-  if (INTEL_USERS[email] && INTEL_USERS[email] === pass) {
-    err.style.display = 'none';
-    sessionStorage.setItem('nexsocial_intel_auth', email);
-    nexShowApp();
-  } else {
-    err.style.display = 'block';
-    document.getElementById('intel-pass').value = '';
-  }
-}
-
-function nexShowApp() {
-  document.getElementById('intel-login-wall').style.display = 'none';
-  sessionStorage.setItem('nex_ok', 'true');
-}
 </script>
 
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4412cf617bb04c19890fddcd86951cc7"}'></script><!-- End Cloudflare Web Analytics -->
