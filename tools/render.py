@@ -101,7 +101,7 @@ def segella_actius(text, marques):
 
 # ── SEO automatic ─────────────────────────────────────────────────────────
 DOMINI = 'https://nexsocial.org'
-OG_IMATGE = DOMINI + '/images/og-cover.jpg'
+OG_IMATGE = DOMINI + '/images/og-nexsocial.jpg'
 # Pagines que no han de sortir a Google (es poden visitar, pero noindex)
 NOINDEX = ('nexgestio/nexlicitia/', 'targeta/')
 
