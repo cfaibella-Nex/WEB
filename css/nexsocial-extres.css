@@ -84,6 +84,6 @@ body.sb-noanim .sidebar,body.sb-noanim .main,body.sb-noanim .topbar{transition:n
 @keyframes corona{to{transform:rotate(360deg)}}
 .contact-info .corona{width:min(94%,470px);left:50%;top:54%;translate:-50% -50%;opacity:.24}
 .colab-bg{position:relative;overflow:hidden;background:#f5f0e8}
-.colab-bg .corona{width:min(40%,470px);right:4%;top:50%;translate:0 -50%;opacity:.9}
-@media(max-width:1000px){.colab-bg .corona{position:relative;width:min(78%,300px);right:auto;top:auto;translate:none;margin:36px auto 0}}
+.colab-bg .corona{width:min(96% - 640px,470px);right:4%;top:50%;translate:0 -50%;opacity:.9}
+@media(max-width:1260px){.colab-bg .corona{position:relative;width:min(78%,300px);right:auto;top:auto;translate:none;margin:36px auto 0}}
 @media(prefers-reduced-motion:reduce){.corona img{animation:none}}
