@@ -2,6 +2,19 @@
    Fitxer a part perque la portada no carrega css/nexsocial.css:
    te el seu propi full d'estils escrit a dins. */
 
+/* ── Logo sencer, en vectorial: menú, barra de dalt i peu ────────────────── */
+:root{--topbar-h:56px}
+.sidebar-logo{padding:20px 22px 16px}
+.sidebar .sidebar-logo .logo-ple{display:block;width:100%;max-width:206px;height:auto}
+.sidebar .sidebar-logo .logo-anella{display:none;width:34px;height:34px}
+.topbar-left .topbar-logo{display:block;flex:none;height:46px;width:auto}
+/* Mòbil: el lema ja va dins del logo, i els botons sense icona hi quedaven com a quadres buits */
+@media(max-width:768px){.topbar .topbar-tagline,.topbar .topbar-btn:not(:has(svg)){display:none}.topbar{padding-left:62px}.mobile-toggle{top:8px}}
+@media(max-width:360px){.topbar-left .topbar-logo{height:38px}}
+/* Amb el menú obert el logo ja hi és, gran, just al costat: la barra no el repeteix */
+@media(min-width:769px){body:not(.sidebar-collapsed) .topbar-left .topbar-logo{display:none}}
+.footer-brand img{display:block;width:100%;max-width:190px;height:auto;opacity:1}
+
 /* ── Menú lateral plegable amb memòria ───────────────────────────────────── */
 /* Plegat: carril de 56 px. La senefa de fulles i el logo es mantenen sempre. */
 .sidebar-collapse{display:flex;align-items:center;justify-content:flex-end;gap:6px;width:100%;
@@ -17,32 +30,29 @@ body.sidebar-collapsed .sidebar{overflow:visible}
 body.sidebar-collapsed .sidebar-collapse{justify-content:center;padding:8px 0}
 body.sidebar-collapsed .sidebar-collapse svg{transform:rotate(180deg)}
 body.sidebar-collapsed .sidebar-logo{padding:18px 0 14px;justify-content:center;gap:0}
-body.sidebar-collapsed .sidebar-logo img{width:34px;height:34px}
+body.sidebar-collapsed .sidebar:not(:hover) .logo-ple{display:none}
+body.sidebar-collapsed .sidebar:not(:hover) .logo-anella{display:block}
 
 /* Plegat i sense el cursor a sobre: s'amaga el text, no la senefa */
-body.sidebar-collapsed .sidebar:not(:hover) .logo-name,
-body.sidebar-collapsed .sidebar:not(:hover) .logo-sub,
 body.sidebar-collapsed .sidebar:not(:hover) .sidebar-footer,
 body.sidebar-collapsed .sidebar:not(:hover) nav,
 body.sidebar-collapsed .sidebar:not(:hover) .sc-txt{opacity:0;visibility:hidden;transition:opacity .18s}
 
 /* Passar-hi el cursor l'obre temporalment per sobre del contingut */
 body.sidebar-collapsed .sidebar:hover{width:260px;box-shadow:2px 0 24px rgba(15,45,30,.14)}
-body.sidebar-collapsed .sidebar:hover .sidebar-logo{padding:32px 22px 22px;justify-content:flex-start;gap:12px}
-body.sidebar-collapsed .sidebar:hover .sidebar-logo img{width:54px;height:54px}
+body.sidebar-collapsed .sidebar:hover .sidebar-logo{padding:20px 22px 16px;justify-content:flex-start}
 body.sidebar-collapsed .sidebar:hover .sidebar-collapse{justify-content:flex-end;padding:8px 18px}
 
 /* A mòbil el menú ja funciona com a calaix: el plegat no s'hi aplica */
 @media(max-width:768px){
   body.sidebar-collapsed{--sidebar-w:260px}
   body.sidebar-collapsed .sidebar-collapse{display:none}
-  body.sidebar-collapsed .sidebar:not(:hover) .logo-name,
-  body.sidebar-collapsed .sidebar:not(:hover) .logo-sub,
   body.sidebar-collapsed .sidebar:not(:hover) .sidebar-footer,
   body.sidebar-collapsed .sidebar:not(:hover) nav,
   body.sidebar-collapsed .sidebar:not(:hover) .sc-txt{opacity:1;visibility:visible}
-  body.sidebar-collapsed .sidebar-logo{padding:32px 22px 22px;justify-content:flex-start;gap:12px}
-  body.sidebar-collapsed .sidebar-logo img{width:54px;height:54px}
+  body.sidebar-collapsed .sidebar-logo{padding:20px 22px 16px;justify-content:flex-start}
+  body.sidebar-collapsed .sidebar:not(:hover) .logo-ple{display:block}
+  body.sidebar-collapsed .sidebar:not(:hover) .logo-anella{display:none}
 }
 
 /* ── Rastre de fulles del punter ─────────────────────────────────────────── */
