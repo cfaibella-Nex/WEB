@@ -240,9 +240,6 @@ const translations = {
 
   // ─── NEXLICITIA ───────────────────────────────────────────────────────────
   "nlicit.tag":            { ca: "Eina pròpia · NexSocial",                        es: "Herramienta propia · NexSocial" },
-  "nlicit.login_title":    { ca: "Ets membre de NexSocial?",                       es: "¿Eres miembro de NexSocial?" },
-  "nlicit.login_desc":     { ca: "Introdueix la contrasenya per accedir a l'eina completa.", es: "Introduce la contraseña para acceder a la herramienta completa." },
-  "nlicit.login_btn":      { ca: "🔒 Accedir a NexlicitIA",                      es: "🔒 Acceder a NexlicitIA" },
 
   // ─── SESSIONS GESTALT ─────────────────────────────────────────────────────
   "gestalt.tag":           { ca: "Acompanyament Gestalt · NexAcompanya",           es: "Acompañamiento Gestalt · NexAcompanya" },

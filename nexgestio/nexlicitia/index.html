@@ -104,7 +104,7 @@
 </div>
 
 <!-- Previsualització NexlicitIA -->
-<div style="padding:32px 48px 48px;">
+<div class="nx-cos" style="padding:32px 48px 48px;">
   <p style="font-size:14.5px;color:#4a5e46;line-height:1.9;margin-bottom:32px;">NexlicitIA és una eina pròpia de NexSocial per a la detecció i gestió automatitzada d'ajudes, subvencions i licitacions públiques del sector social. Mitjançant el seguiment diari de fonts oficials —Generalitat de Catalunya, BDNS, DIBA i grans municipis— identifica convocatòries rellevants, les classifica i les integra en una base de dades pròpia. L'objectiu és que cap ajuda quedi sense detectar i que cada persona o família que acompanyem pugui accedir a tots els recursos als quals té dret.</p>
 
 
@@ -169,13 +169,13 @@
   <div style="margin-bottom:32px;">
     <div style="font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#3d8a62;margin-bottom:20px;">Com funciona · Pipeline automatitzat</div>
 
-    <div style="background:linear-gradient(135deg,rgba(45,107,72,0.12) 0%,rgba(109,191,133,0.08) 50%,rgba(45,107,72,0.1) 100%);border:1px solid rgba(109,191,133,0.2);border-radius:16px;padding:40px 36px;position:relative;overflow:hidden;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);">
+    <div class="nx-caixa" style="background:linear-gradient(135deg,rgba(45,107,72,0.12) 0%,rgba(109,191,133,0.08) 50%,rgba(45,107,72,0.1) 100%);border:1px solid rgba(109,191,133,0.2);border-radius:16px;padding:40px 36px;position:relative;overflow:hidden;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);">
 
       <!-- Cercles de llum de fons -->
       <div style="position:absolute;top:-60px;right:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(109,191,133,0.12) 0%,transparent 70%);pointer-events:none;"></div>
       <div style="position:absolute;bottom:-40px;left:20%;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(45,107,72,0.08) 0%,transparent 70%);pointer-events:none;"></div>
 
-      <div style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:0;align-items:stretch;position:relative;z-index:1;">
+      <div class="nx-passos" style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:0;align-items:stretch;position:relative;z-index:1;">
 
         <!-- Pas 1 -->
         <div style="background:rgba(255,255,255,0.45);border:1px solid rgba(109,191,133,0.25);border-radius:12px;padding:28px 22px;transition:all .4s cubic-bezier(.4,0,.2,1);cursor:default;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);" onmouseover="this.style.background='rgba(255,255,255,0.65)';this.style.borderColor='rgba(45,107,72,0.5)';this.style.boxShadow='0 8px 32px rgba(45,107,72,0.12),inset 0 1px 0 rgba(255,255,255,0.8)';this.style.transform='translateY(-3px)'" onmouseout="this.style.background='rgba(255,255,255,0.45)';this.style.borderColor='rgba(109,191,133,0.25)';this.style.boxShadow='none';this.style.transform='translateY(0)'">
@@ -234,7 +234,7 @@
   </div>
 
   <!-- Fonts de dades -->
-  <div style="background:linear-gradient(135deg,rgba(45,107,72,0.1) 0%,rgba(109,191,133,0.07) 100%);border:1px solid rgba(109,191,133,0.2);border-radius:16px;padding:28px 32px;margin-bottom:40px;backdrop-filter:blur(8px);">
+  <div style="background:linear-gradient(135deg,rgba(45,107,72,0.1) 0%,rgba(109,191,133,0.07) 100%);border:1px solid rgba(109,191,133,0.2);border-radius:16px;padding:28px 32px;backdrop-filter:blur(8px);">
     <div style="font-size:8.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(45,107,72,0.6);margin-bottom:18px;">Fonts de dades</div>
     <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
 
@@ -262,22 +262,21 @@
   </div>
 
   <style>
+  /* Mòbil: marges més ajustats i els tres passos l'un sota l'altre (abans quedaven tallats) */
+  @media(max-width:900px){
+    .nx-cos{padding:28px 18px 32px !important}
+    .nx-caixa{padding:18px !important}
+    .nx-passos{grid-template-columns:1fr !important}
+    .nx-passos>div:nth-child(even){padding:4px 0 !important}
+    .nx-passos>div:nth-child(even) svg{transform:rotate(90deg)}
+    .nx-passos>div:nth-child(even) svg ~ div,.nx-passos>div:nth-child(even) div>div{display:none}
+  }
   @keyframes pulse-dot {
     0%,100%{box-shadow:0 0 6px rgba(45,107,72,0.6);}
     50%{box-shadow:0 0 14px rgba(45,107,72,0.9),0 0 24px rgba(109,191,133,0.3);}
   }
   </style>
 
-  <!-- Accés -->
-  <div style="background:#f0f9ed;border:1px solid rgba(45,107,72,0.1);padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:48px;">
-    <div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:#2d6b48;margin-bottom:6px;">Ets membre de NexSocial?</div>
-      <div style="font-size:12px;color:#4a6858;">Entra amb el teu usuari i contrasenya.</div>
-    </div>
-    <a href="https://nexlicitia.nexsocial.org/" rel="nofollow" class="area-btn" style="white-space:nowrap;text-decoration:none;">
-      🔒 Accedir a NexlicitIA
-    </a>
-  </div>
 
 </div>
 </div>
